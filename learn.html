@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn Python fundamentals with friendly explanations and examples, from variables to functions.">
+  <title>Learn Python — PyPath</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="PyPath home"><span class="brand-mark">Py</span><span>pypath<span class="brand-period">.</span></span></a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span></button><div class="nav-links"><a class="nav-link" href="index.html">Home</a><a class="nav-link active" href="learn.html" aria-current="page">Learn Python</a><a class="nav-link" href="ecosystem.html">Ecosystem</a><a class="nav-link" href="resources.html">Resources</a><a class="nav-cta" href="resources.html">Keep exploring <span aria-hidden="true">↗</span></a></div></nav></header>
+  <main>
+    <section class="page-hero container">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> LEARN PYTHON</div>
+      <h1>A little code.<br><span class="text-accent">A lot of possibility.</span></h1>
+      <p>Python is a programming language known for readable syntax and a broad range of uses. Start with a few building blocks and build from there.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a><span> / </span> Learn Python</div>
+    </section>
+
+    <section class="lesson-section section-pad">
+      <div class="container lesson-layout">
+        <aside class="lesson-sidebar"><div class="sidebar-label">YOUR STARTING POINT</div><a class="sidebar-link active" href="#first-program">01 <span>Your first program</span></a><a class="sidebar-link" href="#variables">02 <span>Values & variables</span></a><a class="sidebar-link" href="#decisions">03 <span>Making decisions</span></a><a class="sidebar-link" href="#functions">04 <span>Reusable functions</span></a><div class="sidebar-tip"><span>✦</span><p>Try each example in a Python interpreter as you go.</p></div></aside>
+        <div class="lesson-content">
+          <article class="lesson-block" id="first-program"><div class="lesson-kicker">01 <span>THE FIRST HELLO</span></div><h2>Make something say hello.</h2><p>In Python, <code>print()</code> displays a message. Put your text inside quotation marks, and you’ve made a program.</p><div class="code-sample"><div class="sample-top"><span>hello.py</span><button class="copy-button" type="button" data-copy="print(&quot;Hello, world!&quot;)">Copy code</button></div><pre><code><span class="code-blue">print</span>(<span class="code-green">"Hello, world!"</span>)</code></pre></div><div class="lesson-note"><span>↳</span> Run this in Python and you’ll see <code>Hello, world!</code> printed below it.</div></article>
+          <article class="lesson-block" id="variables"><div class="lesson-kicker">02 <span>GIVE A VALUE A NAME</span></div><h2>Keep track of useful things.</h2><p>A variable gives a value a name, so you can use it again. Python works with text, whole numbers, decimal numbers, and more.</p><div class="code-sample"><div class="sample-top"><span>favorites.py</span><button class="copy-button" type="button" data-copy="language = &quot;Python&quot;&#10;year_started = 1991&#10;is_fun = True&#10;&#10;print(language)">Copy code</button></div><pre><code><span class="code-purple">language</span> = <span class="code-green">"Python"</span>
+<span class="code-purple">year_started</span> = <span class="code-orange">1991</span>
+<span class="code-purple">is_fun</span> = <span class="code-orange">True</span>
+
+<span class="code-blue">print</span>(language)</code></pre></div><div class="lesson-note"><span>↳</span> Names like <code>language</code> help make code easier to understand.</div></article>
+          <article class="lesson-block" id="decisions"><div class="lesson-kicker">03 <span>CHOOSE WHAT HAPPENS</span></div><h2>Let your program decide.</h2><p>An <code>if</code> statement runs code only when a condition is true. Add <code>else</code> for what should happen otherwise.</p><div class="code-sample"><div class="sample-top"><span>greeting.py</span><button class="copy-button" type="button" data-copy="hour = 10&#10;&#10;if hour &lt; 12:&#10;    print(&quot;Good morning!&quot;)&#10;else:&#10;    print(&quot;Hello!&quot;)">Copy code</button></div><pre><code><span class="code-purple">hour</span> = <span class="code-orange">10</span>
+
+<span class="code-pink">if</span> hour &lt; <span class="code-orange">12</span>:
+    <span class="code-blue">print</span>(<span class="code-green">"Good morning!"</span>)
+<span class="code-pink">else</span>:
+    <span class="code-blue">print</span>(<span class="code-green">"Hello!"</span>)</code></pre></div><div class="lesson-note"><span>↳</span> The indented lines belong to the condition above them.</div></article>
+          <article class="lesson-block" id="functions"><div class="lesson-kicker">04 <span>WRITE IT ONCE, REUSE IT</span></div><h2>Give a task a name.</h2><p>Functions bundle instructions so you can run them when you need them. They can accept information and return a result.</p><div class="code-sample"><div class="sample-top"><span>cheer.py</span><button class="copy-button" type="button" data-copy="def cheer(name):&#10;    return f&quot;You’ve got this, {name}!&quot;&#10;&#10;message = cheer(&quot;Alex&quot;)&#10;print(message)">Copy code</button></div><pre><code><span class="code-pink">def</span> <span class="code-blue">cheer</span>(name):
+    <span class="code-pink">return</span> <span class="code-green">f"You've got this, {name}!"</span>
+
+message = cheer(<span class="code-green">"Alex"</span>)
+<span class="code-blue">print</span>(message)</code></pre></div></article>
+          <div class="lesson-next"><div><span class="next-label">NEXT UP</span><h3>See Python out in the world.</h3></div><a class="button button-primary" href="ecosystem.html">Explore the ecosystem <span aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">Py</span><span>pypath<span class="brand-period">.</span></span></a><p>A friendly field guide to Python.</p><span>Made for curious minds <span class="footer-heart">♥</span></span></div></footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A friendly guide to Python: learn the language, explore its libraries, and find your next project.">
+  <title>PyPath — Your guide to Python</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="PyPath home"><span class="brand-mark">Py</span><span>pypath<span class="brand-period">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="learn.html">Learn Python</a>
+        <a class="nav-link" href="ecosystem.html">Ecosystem</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-cta" href="learn.html">Start learning <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR FRIENDLY PYTHON FIELD GUIDE</div>
+        <h1>Big ideas.<br><span class="text-accent">Small steps.</span></h1>
+        <p class="hero-description">From your first line of code to your next big project, find your way around the world of Python.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="learn.html">Explore the basics <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="ecosystem.html">See what Python can do <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span> No experience needed. Just a little curiosity.</div>
+      </div>
+      <div class="hero-art" aria-label="A Python code example">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="floating-tag tag-left">friendly by design <span>☺</span></div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>first_steps.py</span><span class="window-menu">···</span></div>
+          <div class="code-content">
+            <div class="code-line"><span class="line-number">1</span><span><span class="code-purple">name</span> = <span class="code-green">"future builder"</span></span></div>
+            <div class="code-line"><span class="line-number">2</span><span></span></div>
+            <div class="code-line"><span class="line-number">3</span><span><span class="code-blue">print</span>(<span class="code-green">f"Hello, {name}!"</span>)</span></div>
+            <div class="code-line"><span class="line-number">4</span><span class="code-comment"># your story starts here</span></div>
+            <div class="code-output"><span>›</span> Hello, future builder!<span class="cursor"></span></div>
+          </div>
+        </div>
+        <div class="floating-tag tag-right"><span class="tag-spark">✦</span> one line at a time</div>
+        <div class="hero-squiggle" aria-hidden="true">⌁</div>
+      </div>
+    </section>
+
+    <section class="quick-paths section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">PICK YOUR PATH</div><h2>Python has a place for you.</h2></div>
+          <p>However you like to learn or build, there’s a good place to begin.</p>
+        </div>
+        <div class="path-grid">
+          <a class="path-card card-lilac" href="learn.html"><span class="card-icon">⌘</span><span class="card-number">01 / THE FOUNDATIONS</span><h3>Learn the language</h3><p>Get comfortable with the building blocks, one simple concept at a time.</p><span class="card-arrow">Explore the basics <b>↗</b></span></a>
+          <a class="path-card card-peach" href="ecosystem.html"><span class="card-icon">✳</span><span class="card-number">02 / THE TOOLKIT</span><h3>Meet the ecosystem</h3><p>Discover the libraries and frameworks that help turn ideas into things.</p><span class="card-arrow">Browse the toolkit <b>↗</b></span></a>
+          <a class="path-card card-mint" href="resources.html"><span class="card-icon">↗</span><span class="card-number">03 / YOUR NEXT STEP</span><h3>Find your resources</h3><p>Pick up a project, find a good reference, and keep your momentum going.</p><span class="card-arrow">Find your next step <b>↗</b></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section container">
+      <div class="quote-mark">“</div>
+      <blockquote>Python lets you spend less time wrestling with syntax and more time bringing your ideas to life.</blockquote>
+      <div class="quote-caption"><span class="quote-line"></span> A good thing about Python <span class="quote-line"></span></div>
+    </section>
+
+    <section class="bottom-cta container">
+      <div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Your first step is a good one.</h2><p>Start with the basics. You can figure out the rest as you go.</p></div>
+      <a class="button button-dark" href="learn.html">Let’s get started <span aria-hidden="true">→</span></a>
+      <span class="cta-decoration" aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">Py</span><span>pypath<span class="brand-period">.</span></span></a><p>A friendly field guide to Python.</p><span>Made for curious minds <span class="footer-heart">♥</span></span></div></footer>
+</body>
+</html>
